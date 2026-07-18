@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Green Fahrschule Köln – Führerschein in Sülz | Professionell. Günstig. Familiär.</title>
+<meta name="description" content="Green Fahrschule Köln in Sülz – Dein Führerschein professionell, günstig & familiär. Klassen B, A, A2, BE, LKW (C), Bus (D), Stapler & Modul 95. 25 Jahre Erfahrung, über 1000 Fahrschüler:innen. Jetzt anmelden!" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/logo.png" />
+<style>
+  :root{
+    --green:#12b45c;
+    --green-dark:#0c9a4c;
+    --green-deep:#0a7d3e;
+    --lime:#46d235;
+    --ink:#12211a;
+    --ink-2:#28352e;
+    --muted:#5c6b63;
+    --line:#e5eae7;
+    --bg:#ffffff;
+    --bg-soft:#f3f8f5;
+    --bg-soft-2:#eef4f0;
+    --radius:18px;
+    --shadow:0 18px 50px -18px rgba(12,33,26,.28);
+    --shadow-sm:0 8px 24px -12px rgba(12,33,26,.22);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4,.display{font-family:'Jost',sans-serif;line-height:1.12;letter-spacing:-.01em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Jost',sans-serif;font-weight:700;font-size:.74rem;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--green-dark);
+    margin-bottom:16px;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--green);border-radius:2px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:'Jost',sans-serif;font-weight:600;font-size:1rem;
+    padding:15px 26px;border-radius:999px;cursor:pointer;border:0;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:linear-gradient(120deg,var(--green),var(--lime));color:#fff;box-shadow:0 12px 26px -10px rgba(18,180,92,.7)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px -10px rgba(18,180,92,.8)}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#000;transform:translateY(-2px)}
+  .btn-outline{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+  .btn-outline:hover{border-color:var(--green);color:var(--green-dark);transform:translateY(-2px)}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.93);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{height:34px;width:auto}
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{font-weight:500;font-size:.95rem;color:var(--ink-2);transition:color .15s}
+  .nav-links a:hover{color:var(--green-dark)}
+  .nav-cta{display:flex;align-items:center;gap:14px}
+  .nav-phone{display:flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;color:var(--ink)}
+  .nav-phone svg{color:var(--green)}
+  .burger{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
+  .burger span{width:24px;height:2.5px;background:var(--ink);border-radius:2px;transition:.2s}
+
+  /* HERO */
+  .hero{position:relative;min-height:660px;display:flex;align-items:center;color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+  .hero-bg::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(105deg,rgba(8,28,20,.93) 0%,rgba(8,28,20,.72) 44%,rgba(8,28,20,.30) 100%);}
+  .hero .wrap{position:relative;z-index:2;padding-top:78px;padding-bottom:78px}
+  .hero-inner{max-width:700px}
+  .hero .eyebrow{color:#7ff0a6}
+  .hero .eyebrow::before{background:#7ff0a6}
+  .hero h1{font-size:clamp(2.3rem,6vw,4.1rem);font-weight:800;margin-bottom:20px}
+  .hero h1 .hl{color:var(--lime)}
+  .hero p.lead{font-size:clamp(1.05rem,2.2vw,1.28rem);color:rgba(255,255,255,.9);max-width:580px;margin-bottom:32px;font-weight:400}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:38px}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:12px}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    font-size:.86rem;font-weight:600;backdrop-filter:blur(4px)}
+  .chip svg{color:var(--lime)}
+
+  /* STATS */
+  .stats{background:var(--ink)}
+  .stats .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:40px 0}
+  .stat{text-align:center;padding:8px 12px;position:relative;color:#fff}
+  .stat:not(:last-child)::after{content:"";position:absolute;right:0;top:22%;height:56%;width:1px;background:rgba(255,255,255,.14)}
+  .stat .num{font-family:'Jost';font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);color:#fff;line-height:1}
+  .stat .num span{color:var(--lime);}
+  .stat .lbl{font-size:.8rem;color:rgba(255,255,255,.68);margin-top:8px;font-weight:500}
+
+  /* SECTIONS */
+  section{padding:88px 0}
+  .sec-head{max-width:660px;margin-bottom:52px}
+  .sec-head.center{margin:0 auto 52px;text-align:center}
+  .sec-head h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:700;margin-bottom:16px}
+  .sec-head p{color:var(--muted);font-size:1.08rem}
+  .soft{background:var(--bg-soft)}
+
+  /* WHY / value cards */
+  .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;
+    box-shadow:var(--shadow-sm);transition:transform .2s, box-shadow .2s}
+  .vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .vicon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#e4f7ec,#d1f0dc);color:var(--green-dark);margin-bottom:18px}
+  .vcard h3{font-size:1.22rem;font-weight:700;margin-bottom:10px}
+  .vcard p{color:var(--muted);font-size:.98rem}
+
+  /* CLASSES */
+  .cls-group{margin-bottom:40px}
+  .cls-group:last-child{margin-bottom:0}
+  .cls-group .gh{font-family:'Jost';font-weight:700;font-size:1.05rem;letter-spacing:.02em;
+    margin-bottom:20px;display:flex;align-items:center;gap:12px;color:var(--ink)}
+  .cls-group .gh::after{content:"";flex:1;height:1px;background:var(--line)}
+  .cls-group .gh svg{color:var(--green)}
+  .class-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:18px}
+  .cls{cursor:pointer;border:1px solid var(--line);border-radius:16px;padding:24px 22px;background:#fff;
+    transition:transform .18s, box-shadow .18s, border-color .18s;position:relative;overflow:hidden}
+  .cls::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--green),var(--lime));opacity:0;transition:opacity .18s}
+  .cls:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .cls:hover::before{opacity:1}
+  .cls .badge{font-family:'Jost';font-weight:800;font-size:1.9rem;color:var(--ink);line-height:1}
+  .cls .cat{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark);margin-bottom:14px;display:block}
+  .cls .nm{font-weight:600;font-size:.96rem;margin:10px 0 4px}
+  .cls .more{font-size:.82rem;color:var(--muted);display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-weight:600}
+  .cls .more svg{transition:transform .18s}
+  .cls:hover .more{color:var(--green-dark)}
+  .cls:hover .more svg{transform:translateX(3px)}
+
+  /* AUSBILDUNG two-col */
+  .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .edu{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .edu .top{padding:32px 34px 26px;border-bottom:1px solid var(--line)}
+  .edu .tag{display:inline-block;font-family:'Jost';font-weight:700;font-size:.72rem;letter-spacing:.14em;
+    text-transform:uppercase;color:#fff;background:var(--green);padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  .edu h3{font-size:1.5rem;font-weight:700;margin-bottom:12px}
+  .edu .top p{color:var(--muted)}
+  .edu .body{padding:26px 34px 34px}
+  .edu ul{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .edu li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+  .edu li svg{flex:none;color:var(--green);margin-top:3px}
+  .edu li b{font-weight:700}
+  .hours{margin-top:22px;background:var(--bg-soft);border-radius:14px;padding:18px 20px}
+  .hours h4{font-family:'Jost';font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+  .hours .row{display:flex;justify-content:space-between;gap:14px;font-size:.9rem;padding:6px 0;border-bottom:1px dashed var(--line)}
+  .hours .row:last-child{border-bottom:0}
+  .hours .row span:last-child{font-weight:600;text-align:right}
+
+  /* PREISE */
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .pcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px;box-shadow:var(--shadow-sm);position:relative;transition:transform .2s,box-shadow .2s}
+  .pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .pcard.feat{border:2px solid var(--green);box-shadow:0 18px 44px -18px rgba(18,180,92,.4)}
+  .pcard .ptag{position:absolute;top:-12px;left:30px;background:linear-gradient(120deg,var(--green),var(--lime));color:#fff;font-family:'Jost';font-weight:700;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 14px;border-radius:999px}
+  .pcard h3{font-size:1.35rem;font-weight:700;margin-bottom:4px}
+  .pcard .psub{color:var(--muted);font-size:.9rem;margin-bottom:20px}
+  .pcard .grund{font-family:'Jost';font-weight:800;font-size:2.4rem;color:var(--green-dark);line-height:1}
+  .pcard .grund small{font-size:.9rem;font-weight:500;color:var(--muted);display:block;margin-top:4px;font-family:'Inter'}
+  .pcard ul{list-style:none;margin:22px 0 0;display:flex;flex-direction:column;gap:12px}
+  .pcard li{display:flex;justify-content:space-between;gap:12px;font-size:.94rem;padding-bottom:11px;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+  .pcard li:last-child{border-bottom:0}
+  .pcard li b{font-weight:700;white-space:nowrap}
+  .price-note{text-align:center;color:var(--muted);margin-top:28px;font-size:.94rem}
+
+  /* GALLERY */
+  .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .gal figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow-sm);cursor:pointer;margin:0}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .gal figure:hover img{transform:scale(1.06)}
+  .gal figure::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,33,26,.5),transparent 55%)}
+  .gal .cap{position:absolute;left:14px;bottom:12px;z-index:2;color:#fff;font-weight:600;font-size:.86rem;display:flex;align-items:center;gap:7px}
+
+  /* TEAM */
+  .team-wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .team-quote{background:linear-gradient(135deg,var(--green-deep),var(--green));color:#fff;border-radius:24px;padding:44px 40px}
+  .team-quote .q{font-family:'Jost';font-size:1.6rem;font-weight:700;line-height:1.25;margin-bottom:20px}
+  .team-quote .qa{color:rgba(255,255,255,.85);font-size:.98rem}
+  .team-list{display:flex;flex-direction:column;gap:18px}
+  .tm{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:var(--shadow-sm)}
+  .tm .av{width:52px;height:52px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-family:'Jost';font-weight:800;font-size:1.2rem;color:#fff;background:linear-gradient(135deg,var(--green),var(--lime))}
+  .tm h4{font-size:1.1rem;font-weight:700;margin-bottom:3px}
+  .tm p{color:var(--muted);font-size:.92rem}
+
+  /* LOCATION */
+  .loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .loc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow-sm)}
+  .loc .pin{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#e4f7ec,#d1f0dc);color:var(--green-dark);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .loc h3{font-size:1.4rem;font-weight:700;margin-bottom:6px}
+  .loc .addr{color:var(--muted);font-size:1rem;margin-bottom:20px}
+  .loc .lrow{display:flex;align-items:center;gap:10px;font-size:.95rem;padding:8px 0;color:var(--ink-2)}
+  .loc .lrow svg{color:var(--green);flex:none}
+  .loc .btn{margin-top:20px;width:100%}
+  .area-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .area-pills span{background:var(--bg-soft);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-weight:600;font-size:.86rem;color:var(--ink-2)}
+
+  /* CONTACT / FORM */
+  .contact{background:var(--ink);color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:start}
+  .contact h2{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:16px}
+  .contact .lead{color:rgba(255,255,255,.72);font-size:1.08rem;margin-bottom:30px}
+  .cinfo{display:flex;flex-direction:column;gap:18px;margin-bottom:30px}
+  .cinfo a,.cinfo div{display:flex;align-items:center;gap:14px;color:#fff;font-weight:500}
+  .cinfo .ci{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;color:var(--lime);flex:none}
+  .cinfo small{display:block;color:rgba(255,255,255,.55);font-weight:500;font-size:.78rem}
+  .socials{display:flex;gap:12px}
+  .socials a{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:background .2s}
+  .socials a:hover{background:var(--green)}
+  .form-card{background:#fff;border-radius:22px;padding:34px;color:var(--ink);box-shadow:var(--shadow)}
+  .form-card h3{font-size:1.3rem;font-weight:700;margin-bottom:6px}
+  .form-card p.fh{color:var(--muted);font-size:.94rem;margin-bottom:22px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-weight:600;font-size:.85rem;margin-bottom:7px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;
+    font-size:.96rem;background:var(--bg-soft);transition:border-color .15s, background .15s}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);background:#fff}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-note{font-size:.78rem;color:var(--muted);margin-top:6px}
+  .form-success{display:none;text-align:center;padding:30px 10px}
+  .form-success svg{color:var(--green);margin-bottom:14px}
+  .form-success h3{margin-bottom:8px}
+  .form-success p{color:var(--muted)}
+
+  /* FOOTER */
+  footer{background:#0b1712;color:rgba(255,255,255,.6);padding:56px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .foot-logo{background:#fff;border-radius:12px;padding:12px 16px;display:inline-block;margin-bottom:16px}
+  .foot-logo img{height:28px}
+  .foot-col h4{color:#fff;font-family:'Jost';font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  .foot-col a,.foot-col p{color:rgba(255,255,255,.6);font-size:.92rem;display:block;margin-bottom:9px;transition:color .15s}
+  .foot-col a:hover{color:#fff}
+  .foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:22px;font-size:.82rem;color:rgba(255,255,255,.42)}
+  .foot-desc{font-size:.92rem;max-width:300px;margin-bottom:16px}
+
+  /* MODAL */
+  .modal-overlay{position:fixed;inset:0;background:rgba(8,20,15,.66);backdrop-filter:blur(4px);
+    z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal-overlay.open{display:flex;animation:fade .2s ease}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .modal{background:#fff;border-radius:22px;max-width:520px;width:100%;max-height:90vh;overflow-y:auto;
+    box-shadow:0 30px 80px -20px rgba(0,0,0,.5);animation:pop .25s cubic-bezier(.2,.8,.3,1)}
+  @keyframes pop{from{transform:translateY(16px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+  .modal-head{padding:30px 32px 22px;border-bottom:1px solid var(--line);position:relative}
+  .modal-head .cat{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark)}
+  .modal-head .big{font-family:'Jost';font-weight:800;font-size:2.2rem;margin:6px 0 2px;color:var(--green-dark)}
+  .modal-head h3{font-size:1.15rem;font-weight:700}
+  .modal-close{position:absolute;top:22px;right:22px;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s}
+  .modal-close:hover{background:var(--bg-soft);transform:rotate(90deg)}
+  .modal-body{padding:26px 32px 32px}
+  .modal-body p{color:var(--ink-2);margin-bottom:16px}
+  .modal-body ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:22px}
+  .modal-body li{display:flex;gap:10px;font-size:.95rem;color:var(--ink-2)}
+  .modal-body li svg{color:var(--green);flex:none;margin-top:3px}
+  .modal-body .btn{width:100%}
+  .modal-body .disc{font-size:.76rem;color:var(--muted);margin-top:14px;text-align:center}
+
+  @media(max-width:900px){
+    .nav-links,.nav-phone,.nav-cta{display:none}
+    .burger{display:flex}
+    .why-grid,.edu-grid,.loc-grid,.contact-grid,.team-wrap{grid-template-columns:1fr}
+    .price-grid{grid-template-columns:1fr}
+    .gal-grid{grid-template-columns:repeat(2,1fr)}
+    .stats .grid{grid-template-columns:repeat(3,1fr);gap:20px 8px}
+    .stat:nth-child(3)::after{display:none}
+    .foot-grid{grid-template-columns:1fr;gap:26px}
+    .mobile-menu.open{display:flex}
+  }
+  @media(max-width:520px){
+    section{padding:64px 0}
+    .frow{grid-template-columns:1fr}
+    .gal-grid{grid-template-columns:1fr}
+    .stats .grid{grid-template-columns:repeat(2,1fr)}
+    .stat::after{display:none!important}
+  }
+  .mobile-menu{display:none;flex-direction:column;gap:4px;padding:12px 22px 20px;border-top:1px solid var(--line);background:#fff}
+  .mobile-menu a{padding:12px 4px;font-weight:600;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  .mobile-menu .btn{margin-top:12px}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand"><img src="assets/logo.png" alt="Green Fahrschule Köln Logo" /></a>
+    <nav class="nav-links">
+      <a href="#warum">Warum Green</a>
+      <a href="#klassen">Führerscheinklassen</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#preise">Preise</a>
+      <a href="#team">Team</a>
+      <a href="#standort">Standort</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+49221427172" class="nav-phone">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0221 427172
+      </a>
+      <button class="btn btn-primary" onclick="openEnquiry()">Jetzt anmelden</button>
+    </div>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#warum" onclick="toggleMenu()">Warum Green</a>
+    <a href="#klassen" onclick="toggleMenu()">Führerscheinklassen</a>
+    <a href="#ablauf" onclick="toggleMenu()">Ablauf</a>
+    <a href="#preise" onclick="toggleMenu()">Preise</a>
+    <a href="#team" onclick="toggleMenu()">Team</a>
+    <a href="#standort" onclick="toggleMenu()">Standort</a>
+    <button class="btn btn-primary" onclick="toggleMenu();openEnquiry()">Jetzt anmelden</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0">
+  <div class="hero-bg"><img src="assets/hero.jpg" alt="Fahrschülerin mit Fahrlehrerin in Köln" /></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="eyebrow">Deine Fahrschule in Köln-Sülz</span>
+      <h1>Dein Führerschein in Köln – <span class="hl">professionell, günstig &amp; familiär</span>.</h1>
+      <p class="lead">Herzlich willkommen bei Deiner Green Fahrschule. Aus Deinem Führerscheinwunsch wird unser gemeinsames Ziel – vom Auto über das Motorrad bis zu LKW, Bus, Stapler &amp; Modul 95.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" onclick="openEnquiry()">Kostenlos beraten lassen</button>
+        <a href="#klassen" class="btn btn-ghost">Führerscheinklassen ansehen</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>25 Jahre Erfahrung</span>
+        <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Über 1000 Fahrschüler:innen</span>
+        <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Alle Klassen unter einem Dach</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div class="stat"><div class="num">25</div><div class="lbl">Jahre Erfahrung</div></div>
+      <div class="stat"><div class="num">1000<span>+</span></div><div class="lbl">Fahrschüler:innen</div></div>
+      <div class="stat"><div class="num">5000<span>+</span></div><div class="lbl">Fahrstunden</div></div>
+      <div class="stat"><div class="num">6</div><div class="lbl">im Team – 6x Herzblut</div></div>
+      <div class="stat"><div class="num">seit<span> 2019</span></div><div class="lbl">Green Fahrschule Köln</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY -->
+<section id="warum">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Warum Green Fahrschule</span>
+      <h2>Dein Ausbildungserfolg hat bei uns oberste Priorität.</h2>
+      <p>Seit der Übernahme der langjährig etablierten Fahrschule Jülich im Jahr 2019 haben wir ein klares Ziel: Du sollst Deine Prüfung erfolgreich bestehen – und bestens auf den Straßenverkehr vorbereitet sein. Und das in einem freundlichen, ungezwungenen Umfeld, in dem Du Dich wohlfühlst.</p>
+    </div>
+    <div class="why-grid">
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Umfassende Beratung</h3>
+        <p>Vor der Ausbildung nehmen wir uns Zeit für Dich: persönlich, ehrlich und individuell – damit Du von Anfang an weißt, worauf es ankommt.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Beste Fahrausbildung</h3>
+        <p>Mit erfahrenen, stets motivierten Fahrlehrern und neuesten Fahrschulfahrzeugen bringen wir Dir sicher und strukturiert den Spaß am Fahren bei.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Geduldig &amp; einfühlsam</h3>
+        <p>Unsere geduldigen und einfühlsamen Fahrlehrer gehen gezielt auf Deine Bedürfnisse ein – so haben wir schon so manchen „Härtefall" zum Führerschein verholfen.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Flexible Termine</h3>
+        <p>Ein moderner Unterrichtsraum in ungezwungener Atmosphäre und flexible Termingestaltung – Deine Ausbildung passt sich Deinem Alltag an.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section id="klassen" class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Führerscheinklassen</span>
+      <h2>Bei uns werden alle mobil.</h2>
+      <p>Ob Auto, Motorrad oder Berufskraftverkehr – tippe auf eine Klasse für alle Details.</p>
+    </div>
+
+    <div class="cls-group">
+      <div class="gh"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M6 17l-1.5-5.5A2 2 0 0 1 6.4 9h11.2a2 2 0 0 1 1.9 2.5L18 17"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg>Auto &amp; Anhänger</div>
+      <div class="class-grid" id="grid-auto"></div>
+    </div>
+
+    <div class="cls-group">
+      <div class="gh"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M15 17h-5l-3-5h9l2 3M9 6h3l3 6"/></svg>Motorrad</div>
+      <div class="class-grid" id="grid-motorrad"></div>
+    </div>
+
+    <div class="cls-group">
+      <div class="gh"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h13v11H1zM14 9h4l3 3v5h-7"/><circle cx="5.5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Berufskraftverkehr</div>
+      <div class="class-grid" id="grid-beruf"></div>
+    </div>
+
+    <p style="text-align:center;color:var(--muted);margin-top:36px;font-size:.94rem">Nicht sicher, welche Klasse die richtige ist? <a href="#" onclick="openEnquiry();return false" style="color:var(--green-dark);font-weight:600">Wir beraten Dich kostenlos &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ABLAUF / THEORIE & PRAXIS -->
+<section id="ablauf">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Theorie &amp; Praxis</span>
+      <h2>Theorie und Praxis – wir sorgen dafür, dass beides perfekt passt.</h2>
+      <p>Unsere Fahrlehrer:innen vermitteln Dir nicht nur die entscheidenden theoretischen Inhalte, sondern begleiten Dich Schritt für Schritt auf die Straße.</p>
+    </div>
+    <div class="edu-grid">
+      <div class="edu">
+        <div class="top">
+          <span class="tag">Theorie</span>
+          <h3>Theoretischer Unterricht</h3>
+          <p>In einem modernen Unterrichtsraum und in ungezwungener Atmosphäre bereiten wir Dich gezielt auf die theoretische Prüfung vor – Thema für Thema.</p>
+        </div>
+        <div class="body">
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Alle Pflichtthemen (1–12) sowie die Zusatzstoffe für Auto &amp; Motorrad</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Unterricht an <b>6 Tagen die Woche</b> zu festen Zeiten</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Aktueller Theorieplan – Du steigst flexibel ein, wann es passt</span></li>
+          </ul>
+          <div class="hours">
+            <h4>Theorie-Zeiten</h4>
+            <div class="row"><span>Montag</span><span>18:30 Uhr</span></div>
+            <div class="row"><span>Dienstag</span><span>18:00 Uhr</span></div>
+            <div class="row"><span>Mittwoch &amp; Donnerstag</span><span>18:30 Uhr</span></div>
+            <div class="row"><span>Freitag &amp; Samstag</span><span>11:30 Uhr</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="top">
+          <span class="tag">Praxis</span>
+          <h3>Praktische Fahrausbildung</h3>
+          <p>Auf neuesten Fahrschulfahrzeugen bringen wir Dich sicher ans Ziel – so lange, bis wir den Eindruck haben, dass Du fit für die Prüfung und den Straßenverkehr bist.</p>
+        </div>
+        <div class="body">
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Individuelles Tempo – wir bilden Dich aus, so lange Du es brauchst</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Neueste Fahrschulfahrzeuge &amp; eine gepflegte Fahrschulflotte</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Praxisnah für die Region – von Sülz über die Südstadt bis Ehrenfeld</span></li>
+          </ul>
+          <div class="hours">
+            <h4>Unser Ausbildungsgebiet</h4>
+            <div class="area-pills" style="margin-top:2px">
+              <span>Sülz</span><span>Südstadt</span><span>Altstadt</span><span>Innenstadt</span><span>Zollstock</span><span>Müngersdorf</span><span>Ehrenfeld</span><span>Bilderstöckchen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREISE -->
+<section id="preise" class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Preise</span>
+      <h2>Faire Preise, transparent aufgeführt.</h2>
+      <p>Nicht nur der Preis ist entscheidend, sondern auch die Qualität der Fahrausbildung – mit professionellen Fahrlehrern lernst Du besser und schneller.</p>
+    </div>
+    <div class="price-grid">
+      <div class="pcard feat">
+        <span class="ptag">Beliebteste Wahl</span>
+        <h3>Klasse B</h3>
+        <p class="psub">Auto / PKW</p>
+        <div class="grund">250&nbsp;€<small>Grundbetrag</small></div>
+        <ul>
+          <li><span>Fahrstunde (45 min)</span><b>75,00&nbsp;€</b></li>
+          <li><span>Sonderfahrt (45 min)</span><b>75,00&nbsp;€</b></li>
+          <li><span>Vorstellung zur Prüfung</span><b>249&nbsp;€</b></li>
+        </ul>
+      </div>
+      <div class="pcard">
+        <h3>Klasse A</h3>
+        <p class="psub">Motorrad</p>
+        <div class="grund">250&nbsp;€<small>Grundbetrag</small></div>
+        <ul>
+          <li><span>Fahrstunde (45 min)</span><b>80,00&nbsp;€</b></li>
+          <li><span>Sonderfahrt (45 min)</span><b>80,00&nbsp;€</b></li>
+          <li><span>Vorstellung zur Prüfung</span><b>279&nbsp;€</b></li>
+        </ul>
+      </div>
+      <div class="pcard">
+        <h3>Klasse B + A</h3>
+        <p class="psub">Auto &amp; Motorrad kombiniert</p>
+        <div class="grund">400&nbsp;€<small>Grundbetrag</small></div>
+        <ul>
+          <li><span>Fahrstunde Auto</span><b>75,00&nbsp;€</b></li>
+          <li><span>Fahrstunde Motorrad</span><b>80,00&nbsp;€</b></li>
+          <li><span>Prüfung Auto / Motorrad</span><b>249 / 279&nbsp;€</b></li>
+        </ul>
+      </div>
+    </div>
+    <p class="price-note">Weitere Preise für die Klassen A2, B-Schnellkurs, LKW, Bus, Stapler &amp; Modul 95 findest Du in den jeweiligen Preistabellen. <a href="#" onclick="openEnquiry();return false" style="color:var(--green-dark);font-weight:600">Bei Fragen kontaktiere uns &rarr;</a></p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="einblicke">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Einblicke</span>
+      <h2>Echte Ausbildung. Echte Fahrzeuge.</h2>
+      <p>Ein Blick in unsere praxisnahe Ausbildung – vom LKW über den Bus bis zum Gabelstapler.</p>
+    </div>
+    <div class="gal-grid">
+      <figure onclick="openImg('assets/lkw1.jpg')"><img src="assets/lkw1.jpg" alt="LKW-Ausbildung Green Fahrschule Köln" loading="lazy"><span class="cap">LKW-Ausbildung · Klasse C</span></figure>
+      <figure onclick="openImg('assets/bus2.jpg')"><img src="assets/bus2.jpg" alt="Bus-Ausbildung Green Fahrschule Köln" loading="lazy"><span class="cap">Bus-Ausbildung · Klasse D</span></figure>
+      <figure onclick="openImg('assets/stapler1.jpg')"><img src="assets/stapler1.jpg" alt="Gabelstapler-Ausbildung Green Fahrschule Köln" loading="lazy"><span class="cap">Gabelstapler-Ausbildung</span></figure>
+      <figure onclick="openImg('assets/lkw3.jpg')"><img src="assets/lkw3.jpg" alt="LKW-Fahrschulfahrzeug Green Fahrschule" loading="lazy"><span class="cap">Praxisnah &amp; realistisch</span></figure>
+      <figure onclick="openImg('assets/bus1.jpg')"><img src="assets/bus1.jpg" alt="Fahrstunde in Köln und Umgebung" loading="lazy"><span class="cap">Unterwegs in &amp; um Köln</span></figure>
+      <figure onclick="openImg('assets/stapler2.jpg')"><img src="assets/stapler2.jpg" alt="Flurförderzeug-Training Green Fahrschule" loading="lazy"><span class="cap">Flurförderzeuge &amp; Logistik</span></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Unser Team</span>
+      <h2>6x Herzblut für Deinen Führerschein.</h2>
+      <p>Unser Team besteht aus der Familie Milardovic (Inh.) und motivierten, qualifizierten Mitarbeitern – freundliche und zuverlässige Fahrlehrer, die durch jahrelange Erfahrung gezielt auf Deine Bedürfnisse eingehen.</p>
+    </div>
+    <div class="team-wrap">
+      <div class="team-quote">
+        <div class="q">„Wer Menschen auf die Straße bringt, muss selbst dort gewesen sein."</div>
+        <p class="qa">Aus über vier Jahrzehnten gemeinsamer Erfahrung in Transport, Logistik und Bildung – vom Fahrer über den Disponenten bis zum Dozenten und Verkehrsleiter. Wir kommen aus der Praxis. Und wir bilden für die Praxis aus.</p>
+      </div>
+      <div class="team-list">
+        <div class="tm">
+          <div class="av">FM</div>
+          <div><h4>Familie Milardovic</h4><p>Inhaber der Green Fahrschule Köln – seit der Übernahme der Fahrschule Jülich 2019 mit Herzblut für die Region Sülz.</p></div>
+        </div>
+        <div class="tm">
+          <div class="av">JM</div>
+          <div><h4>Josip Milardovic</h4><p>Fahrlehrer &amp; Dozent · Berufskraftfahrerausbilder · Verkehrsleiter. Spezialisiert auf praxisnahe Ausbildung im LKW-, Bus- &amp; Flurförderbereich.</p></div>
+        </div>
+        <div class="tm">
+          <div class="av">HY</div>
+          <div><h4>Hüseyin Yavuz</h4><p>Fahrlehrer &amp; Dozent · Berufskraftfahrerausbilder · Verkehrsleiter. Dozent für Güter- und Personenverkehr mit echtem Praxisbezug.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STANDORT -->
+<section id="standort">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Standort &amp; Öffnungszeiten</span>
+      <h2>Hier findest Du uns</h2>
+      <p>Mitten in Köln-Sülz – am selben etablierten Standort wie die frühere Fahrschule Jülich.</p>
+    </div>
+    <div class="loc-grid">
+      <div class="loc">
+        <div class="pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
+        <h3>Green Fahrschule Köln</h3>
+        <p class="addr">Zülpicher Str. 196<br>50937 Köln (Sülz)</p>
+        <div class="lrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>0221 427172</div>
+        <div class="lrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg>info@green-fahrschule.de</div>
+        <button class="btn btn-primary" onclick="openEnquiry()">Kostenlos beraten lassen</button>
+      </div>
+      <div class="loc">
+        <div class="pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Öffnungszeiten</h3>
+        <p class="addr">Persönlich für Dich da – komm einfach vorbei oder ruf uns an.</p>
+        <div class="hours" style="margin-top:0;background:var(--bg-soft)">
+          <div class="row"><span>Montag – Donnerstag</span><span>12:00 – 19:00 Uhr</span></div>
+          <div class="row"><span>Freitag</span><span>12:00 – 16:30 Uhr</span></div>
+          <div class="row"><span>Samstag &amp; Sonntag</span><span>geschlossen</span></div>
+        </div>
+        <div class="lrow" style="margin-top:16px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg>Gut erreichbar in Köln-Sülz</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow" style="color:#7ff0a6">Kontakt &amp; Anmeldung</span>
+        <h2>Starte jetzt Deinen Führerschein.</h2>
+        <p class="lead">Lerne uns kennen und überzeuge Dich selbst. Fülle das Formular aus – wir melden uns schnellstmöglich bei Dir zurück.</p>
+        <div class="cinfo">
+          <a href="tel:+49221427172"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span>0221 427172<small>Ruf uns direkt an</small></span></a>
+          <a href="mailto:info@green-fahrschule.de"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></span><span>info@green-fahrschule.de<small>Schreib uns eine E-Mail</small></span></a>
+          <div><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></span><span>Zülpicher Str. 196, 50937 Köln<small>Köln-Sülz</small></span></div>
+        </div>
+        <div class="socials">
+          <a href="https://www.instagram.com/green_fahrschule/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <!-- FORM -->
+      <div class="form-card">
+        <div id="formInner">
+          <h3>Kostenlos beraten lassen</h3>
+          <p class="fh">Fülle das Formular aus – wir melden uns bei Dir.</p>
+          <form onsubmit="submitForm(event)">
+            <div class="frow">
+              <div class="field"><label>Vorname &amp; Name</label><input required type="text" placeholder="Dein Name"></div>
+              <div class="field"><label>Telefon</label><input required type="tel" placeholder="Deine Nummer"></div>
+            </div>
+            <div class="field"><label>E-Mail</label><input type="email" placeholder="deine@email.de"></div>
+            <div class="field"><label>Wunschklasse</label>
+              <select id="f_class">
+                <option>Klasse B (Auto)</option>
+                <option>Klasse B96 / B196</option>
+                <option>Klasse BE (Anhänger)</option>
+                <option>Klasse A / A2 (Motorrad)</option>
+                <option>Klasse C (LKW)</option>
+                <option>Klasse D (Bus)</option>
+                <option>Stapler</option>
+                <option>Modul 95</option>
+                <option>Noch unsicher</option>
+              </select>
+            </div>
+            <div class="field"><label>Nachricht (optional)</label><textarea rows="2" placeholder="Deine Frage an uns…"></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Anfrage absenden</button>
+            <p class="form-note">Mit der Übermittlung Deiner Anfrage erklärst Du Dich mit unseren Datenschutzbedingungen einverstanden.</p>
+          </form>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+          <h3>Danke, wir haben Deine Anfrage!</h3>
+          <p>Wir melden uns schnellstmöglich bei Dir zurück. Bis gleich bei Deiner Green Fahrschule!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="assets/logo.png" alt="Green Fahrschule Köln"></div>
+        <p class="foot-desc">Professionell. Günstig. Familiär. Deine Fahrschule in Köln-Sülz – vom Auto über das Motorrad bis zu LKW, Bus, Stapler &amp; Modul 95.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/green_fahrschule/" target="_blank" rel="noopener" aria-label="Instagram" style="width:42px;height:42px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Standort</h4>
+        <p>Zülpicher Str. 196<br>50937 Köln (Sülz)</p>
+        <p>Mo–Do 12:00–19:00 Uhr<br>Fr 12:00–16:30 Uhr</p>
+      </div>
+      <div class="foot-col">
+        <h4>Kontakt</h4>
+        <a href="tel:+49221427172">0221 427172</a>
+        <a href="mailto:info@green-fahrschule.de">info@green-fahrschule.de</a>
+        <a href="#klassen">Führerscheinklassen</a>
+        <a href="#preise">Preise</a>
+        <a href="#kontakt">Jetzt anmelden</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Green Fahrschule Köln</span>
+      <span>Impressum · Datenschutzerklärung</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script>
+/* ---- Führerscheinklassen (nur die tatsächlich angebotenen Klassen) ---- */
+const CLASSES = [
+  {g:'auto', code:'B', cat:'Auto', name:'Der Auto-Führerschein', desc:'Die Fahrerlaubnisklasse B ist der häufigste Einstieg in die mobile Unabhängigkeit. Damit bist Du berechtigt, mehrspurige Kraftfahrzeuge mit einer zulässigen Gesamtmasse von 3,5 Tonnen zu führen. Oder einfacher erklärt: Mit der Klasse B darfst Du Auto fahren.',
+    points:['Kraftfahrzeuge bis 3,5 t zulässige Gesamtmasse','Neueste Fahrschulfahrzeuge','Beliebteste Klasse – strukturiert & günstig']},
+  {g:'auto', code:'B96', cat:'Auto', name:'Auto mit größerem Anhänger', desc:'Die Erweiterung B96 erlaubt Dir das Fahren von Gespannen aus Zugfahrzeug (Klasse B) und Anhänger mit einer Gesamtmasse von bis zu 4,25 Tonnen. Statt einer Prüfung absolvierst Du eine praktische Schulung bei uns.',
+    points:['Gespann bis 4,25 t zulässige Gesamtmasse','Schulung statt Prüfung','Ideal für Wohnwagen & Anhänger']},
+  {g:'auto', code:'B196', cat:'Auto', name:'Leichtkraftrad mit Klasse B', desc:'Mit der Schlüsselzahl 196 darfst Du als Inhaber:in der Klasse B auch Leichtkrafträder bis 125 ccm fahren – ohne separate Motorradprüfung, nach einer zusätzlichen Schulung. Sprich uns für die Details gerne an.',
+    points:['Leichtkrafträder bis 125 ccm / 11 kW','Voraussetzung: bestehende Klasse B','Ohne separate Prüfung – nach Schulung']},
+  {g:'auto', code:'BE', cat:'Auto', name:'Auto mit Anhänger', desc:'Die Klasse BE erweitert Deine Klasse B um größere Anhänger. Perfekt für Wohnwagen, Pferde- oder Bootsanhänger sowie den Transport. Setzt eine bestehende Klasse B voraus.',
+    points:['Zugfahrzeug Klasse B + größerer Anhänger','Perfekt für Wohnwagen, Transport & Freizeit','Aufbauend auf der Klasse B']},
+
+  {g:'motorrad', code:'A', cat:'Motorrad', name:'Motorrad – unbegrenzt', desc:'Wer die absolute Freiheit auf zwei Rädern erleben möchte, ist bei der Klasse A richtig. Sie berechtigt Dich, Krafträder – auch mit Beiwagen – mit einem Hubraum von mehr als 50 ccm bzw. einer Höchstgeschwindigkeit von mehr als 45 km/h zu führen. Bei uns steht neben der Sicherheit auch der Fahrspaß groß geschrieben.',
+    points:['Krafträder ohne Leistungsbegrenzung','Fahrsicherheit & Fahrspaß im Fokus','Faire Preisgestaltung von Anfang an']},
+  {g:'motorrad', code:'A2', cat:'Motorrad', name:'Motorrad – mittlere Klasse', desc:'Die Klasse A2 ist der ideale Einstieg für Motorräder bis 35 kW (48 PS) – und die Grundlage für den späteren Aufstieg in die offene Klasse A. Weitere Preise und Details zur A2 besprechen wir gerne persönlich mit Dir.',
+    points:['Motorräder bis 35 kW (48 PS)','Idealer Einstieg auf zwei Rädern','Späterer Aufstieg zur Klasse A möglich']},
+
+  {g:'beruf', code:'C', cat:'LKW', name:'LKW-Führerschein', desc:'Unsere LKW-Ausbildung bringt Theorie und Praxis konsequent zusammen. Schon in der Theoriephase klären wir: Wohin soll der Weg führen – Gefahrgut, Lebensmitteltransport, Linien- oder Fernverkehr? In der Praxis trainieren wir gezielt: vom realistischen Rangieren auf Speditionshöfen über Rampensituationen bis zur Kommunikation im Kundenkontakt.',
+    points:['Lenk- & Ruhezeiten, digitale Tachografen','Ladungssicherung & Fahrzeugbeherrschung','Ausbilder mit über 40 Jahren Praxiserfahrung']},
+  {g:'beruf', code:'D', cat:'Bus', name:'Bus-Führerschein', desc:'Wer Menschen auf die Straße bringt, muss selbst dort gewesen sein. In der Klasse D bereiten wir Dich praxisnah auf den Personenverkehr vor – ob Linien- oder Fernverkehr. Wir beraten ehrlich und individuell und trainieren alles, was die Realität fordert.',
+    points:['Praxisnahe Ausbildung für den Personenverkehr','Linien- & Fernverkehr','Dozenten aus der Transport- & Logistikbranche']},
+  {g:'beruf', code:'Stapler', cat:'Flurförderzeuge', name:'Gabelstapler-Ausbildung', desc:'Auch beim Staplerschein bringen wir Theorie und Praxis konsequent zusammen. In der Praxisphase trainieren wir gezielt – vom realistischen Rangieren im Lager bis zur Kommunikation im Kundenkontakt. Wir vermitteln alles, was die Realität fordert.',
+    points:['Flurförderzeuge sicher beherrschen','Realistisches Rangieren im Lager','Praxisnah für Logistik & Betrieb']},
+  {g:'beruf', code:'95', cat:'Weiterbildung', name:'Modul 95', desc:'Die Berufskraftfahrer-Weiterbildung (Schlüsselzahl 95) hält Dich als Fahrer:in im Güter- und Personenverkehr auf dem aktuellen Stand. Wir kommen aus der Praxis – und wir bilden für die Praxis aus.',
+    points:['Weiterbildung für Berufskraftfahrer:innen','Güter- & Personenverkehr','Von erfahrenen Dozenten & Verkehrsleitern']},
+];
+const groups={auto:'grid-auto',motorrad:'grid-motorrad',beruf:'grid-beruf'};
+CLASSES.forEach((c,i)=>{
+  const grid=document.getElementById(groups[c.g]);
+  const el=document.createElement('div');
+  el.className='cls';
+  el.onclick=()=>openClass(i);
+  el.innerHTML=`<span class="cat">${c.cat}</span><div class="badge">${c.code}</div><div class="nm">${c.name}</div>
+    <span class="more">Details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>`;
+  grid.appendChild(el);
+});
+
+const modal=document.getElementById('modal'), box=document.getElementById('modalBox');
+function openClass(i){
+  const c=CLASSES[i];
+  box.innerHTML=`
+    <div class="modal-head">
+      <button class="modal-close" onclick="closeModal()" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <span class="cat">${c.cat}</span>
+      <div class="big">Klasse ${c.code}</div>
+      <h3>${c.name}</h3>
+    </div>
+    <div class="modal-body">
+      <p>${c.desc}</p>
+      <ul>${c.points.map(p=>`<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>${p}</span></li>`).join('')}</ul>
+      <button class="btn btn-primary" onclick="closeModal();openEnquiry('Klasse ${c.code}')">Klasse ${c.code} anfragen</button>
+      <p class="disc">Kostenlose &amp; unverbindliche Beratung bei der Green Fahrschule Köln.</p>
+    </div>`;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function openImg(src){
+  box.innerHTML=`<button class="modal-close" onclick="closeModal()" style="position:absolute;top:16px;right:16px;z-index:3" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 6 6 18M6 6l12 12"/></svg></button><img src="${src}" alt="Green Fahrschule Köln" style="border-radius:22px;width:100%">`;
+  box.style.background='transparent';box.style.boxShadow='none';box.style.position='relative';box.style.maxWidth='620px';
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function openEnquiry(cls){
+  box.style.background='';box.style.boxShadow='';box.style.maxWidth='';
+  box.innerHTML=`
+    <div class="modal-head">
+      <button class="modal-close" onclick="closeModal()" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <span class="cat">Anmeldung</span>
+      <h3 style="font-size:1.4rem;margin-top:6px">Kostenlos beraten lassen</h3>
+    </div>
+    <div class="modal-body" id="mBody">
+      <form onsubmit="submitForm(event,true)">
+        <div class="field"><label>Vorname &amp; Name</label><input required type="text" placeholder="Dein Name"></div>
+        <div class="frow">
+          <div class="field"><label>Telefon</label><input required type="tel" placeholder="Deine Nummer"></div>
+          <div class="field"><label>E-Mail</label><input type="email" placeholder="deine@email.de"></div>
+        </div>
+        <div class="field"><label>Wunschklasse</label>
+          <select><option ${cls==='Klasse B'?'selected':''}>Klasse B (Auto)</option><option ${cls==='Klasse B96'?'selected':''}>Klasse B96</option><option ${cls==='Klasse B196'?'selected':''}>Klasse B196</option><option ${cls==='Klasse BE'?'selected':''}>Klasse BE (Anhänger)</option><option ${cls==='Klasse A'?'selected':''}>Klasse A (Motorrad)</option><option ${cls==='Klasse A2'?'selected':''}>Klasse A2</option><option ${cls==='Klasse C'?'selected':''}>Klasse C (LKW)</option><option ${cls==='Klasse D'?'selected':''}>Klasse D (Bus)</option><option ${cls==='Klasse Stapler'?'selected':''}>Stapler</option><option ${cls==='Klasse 95'?'selected':''}>Modul 95</option><option>Noch unsicher</option></select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Anfrage absenden</button>
+        <p class="disc" style="margin-top:12px">Wir melden uns schnellstmöglich bei Dir zurück.</p>
+      </form>
+    </div>`;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeModal(){modal.classList.remove('open');document.body.style.overflow='';box.style.background='';box.style.boxShadow='';box.style.maxWidth='';box.style.position='';}
+function submitForm(e,inModal){
+  e.preventDefault();
+  if(inModal){
+    document.getElementById('mBody').innerHTML=`<div style="text-align:center;padding:20px 6px">
+      <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#12b45c" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+      <h3 style="margin:14px 0 8px;font-family:Jost">Danke, wir haben Deine Anfrage!</h3>
+      <p style="color:var(--muted)">Wir melden uns schnellstmöglich bei Dir zurück. Bis gleich bei Deiner Green Fahrschule!</p></div>`;
+  }else{
+    document.getElementById('formInner').style.display='none';
+    document.getElementById('formSuccess').style.display='block';
+  }
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+</script>
+</body>
+</html>
